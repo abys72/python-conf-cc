@@ -1,0 +1,40 @@
+[MASTER]
+# Carpetas o archivos a ignorar
+ignore=venv,__pycache__,build,dist
+ignore-patterns=test_.*\.py
+
+# Máximo número de procesos para análisis paralelo
+jobs=4
+
+[MESSAGES CONTROL]
+# Desactivar mensajes específicos (ejemplo: missing-docstring)
+disable=
+    C0114,  # missing-module-docstring
+    C0115,  # missing-class-docstring
+    C0116,  # missing-function-docstring
+    R0903,  # too-few-public-methods
+    R0801   # duplicate-code
+
+[REPORTS]
+# No mostrar el informe final de puntuación, solo errores y warnings
+reports=no
+
+[FORMAT]
+# Longitud máxima de línea
+max-line-length=100
+
+# Indentación en espacios
+indent-string='    '
+
+[TYPECHECK]
+# Módulos que pylint debería ignorar
+ignored-modules=pygame,numpy,torch
+ignored-classes=SQLObject, optparse.Values
+
+[DESIGN]
+# Máximo número de argumentos en funciones
+max-args=7
+# Máximo número de atributos en una clase
+max-attributes=10
+# Máximo número de métodos en una clase
+max-methods=20
